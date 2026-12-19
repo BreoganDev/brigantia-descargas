@@ -20,3 +20,11 @@ Los archivos «Source code» que genera GitHub contienen solo la documentación 
 Para probar una locución sin subir una muestra, elige **Edge-TTS gratis** o **Gemini TTS**. Edge necesita conexión a internet y Gemini requiere una clave de Google AI Studio. Estos motores usan voces de catálogo.
 
 Para clonar una voz con Fish Audio, elige un perfil autorizado. Si tu configuración anterior conserva el modelo de pago y recibes un aviso de saldo, selecciona **s2.1-pro-free** en el campo **Modelo Fish Audio**. La cuota de la API es independiente de la suscripción.
+
+## Modo Código desde la versión 0.5.0
+
+Elige **Código** en la barra lateral y abre la carpeta de tu proyecto. Puedes pedir una revisión, editar archivos y ejecutar pruebas. Al cambiar de carpeta se abre otra conversación.
+
+Revisa los cambios y los comandos antes de autorizarlos. La terminal utiliza los permisos de tu cuenta y el proveedor del modelo recibe el código que consulta el agente.
+
+Si utilizas DeepSeek V4.1 Flash en OpenRouter, puedes ajustar el razonamiento en el menú de opciones del motor.
